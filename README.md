@@ -269,7 +269,6 @@ before acting on them.
 
 **Jahnavi Challabathula**
 
-GitHub: [Add your GitHub profile link](https://github.com/)
 
 ------------------------------------------------------------------------
 
